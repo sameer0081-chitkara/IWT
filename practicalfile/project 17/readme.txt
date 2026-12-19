@@ -1,0 +1,4 @@
+Aim:
+Develop a website by applying CSS transforms,
+transitions, and keyframe animations to images, buttons,
+cards, and other interface elements.
