@@ -1,0 +1,1 @@
+Aim: Enhance the Student Registration form by implementing HTML5 Validation using required, pattern, min, max, min length, max length, email, and other appropriate attributes.

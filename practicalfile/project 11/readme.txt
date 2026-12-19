@@ -1,0 +1,1 @@
+Aim: Create a Webpage and style it using inline, internal, and external CSS. demonstrating selectors, colors, units, typography and basic text Styling

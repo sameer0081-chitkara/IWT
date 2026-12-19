@@ -1,0 +1,2 @@
+AIM:
+Create a HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
