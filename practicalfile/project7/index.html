@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration with Validation</title>
+</head>
+
+<body style="width:120mm; margin:auto;">
+<h1 align="center" style="color:#1f4e79;">Student Registration Form</h1>
+<p align="center">Hover over a field to see its rules.</p>
+<form >
+<fieldset>
+  <legend style="color:#1f4e79;"><b>Personal Details</b></legend>
+  <table width="100%" cellpadding="6">
+    <tr>
+      <td width="38%">Full Name</td>
+      <td><input type="text" required minlength="3" maxlength="40"
+          pattern="[A-Za-z ]+" title="Letters and spaces only, 3 to 40 characters"></td>
+    </tr>
+    <tr>
+      <td>Roll Number</td>
+      <td><input type="text" required maxlength="7"
+          pattern="[A-Z]{3}[0-9]{4}" title="3 capital letters followed by 4 digits, e.g. CSE1234"></td>
+    </tr>
+    <tr>
+      <td>Date of Birth</td>
+      <td><input type="date" required min="2000-01-01" max="2009-12-31"
+          title="Born between 2000 and 2009"></td>
+    </tr>
+    <tr>
+      <td>Age</td>
+      <td><input type="number" required min="17" max="30" title="Age must be between 17 and 30"></td>
+    </tr>
+    <tr>
+      <td>Gender</td>
+      <td>
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+      </td>
+    </tr>
+    <tr>
+      <td>Email</td>
+      <td><input type="email" required title="Enter a valid email address"></td>
+    </tr>
+    <tr>
+      <td>Mobile Number</td>
+      <td><input type="tel" required maxlength="10"
+          pattern="[6-9][0-9]{9}" title="10 digits, starting with 6, 7, 8 or 9"></td>
+    </tr>
+    <tr>
+      <td>PIN Code</td>
+      <td><input type="text" required maxlength="6"
+          pattern="[0-9]{6}" title="Exactly 6 digits"></td>
+    </tr>
+    <tr>
+      <td valign="top">Address</td>
+      <td><textarea rows="4" cols="28" required minlength="10" maxlength="150"
+          title="10 to 150 characters"></textarea></td>
+    </tr>
+  </table>
+</fieldset>
+<br>
+<fieldset>
+  <legend style="color:#1f4e79;"><b>Academic Details</b></legend>
+  <table width="100%" cellpadding="6">
+    <tr>
+      <td width="38%">Course</td>
+      <td>
+        <select required title="Choose a course">
+          <option value="">-- Select --</option>
+          <option>B.Tech</option><option>B.Sc</option><option>B.Com</option><option>BCA</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>12th Percentage</td>
+      <td><input type="number" required min="50" max="100" step="0.01"
+          title="Minimum 50, maximum 100"></td>
+    </tr>
+    <tr>
+      <td valign="top">Interests</td>
+      <td>
+        <input type="checkbox"> Sports<br>
+        <input type="checkbox"> Music<br>
+        <input type="checkbox"> Dance<br>
+        <input type="checkbox"> Coding Club
+      </td>
+    </tr>
+  </table>
+</fieldset>
+<br>
+<fieldset>
+  <legend style="color:#1f4e79;"><b>Create Your Account</b></legend>
+  <table width="100%" cellpadding="6">
+    <tr>
+      <td width="38%">Username</td>
+      <td><input type="text" required minlength="5" maxlength="15"
+          pattern="[A-Za-z0-9_]+" title="5 to 15 letters, digits or underscores"></td>
+    </tr>
+    <tr>
+      <td>Password</td>
+      <td><input type="password" required minlength="8" maxlength="20"
+          pattern="(?=.*[0-9])(?=.*[A-Z]).{8,20}"
+          title="8 to 20 characters with at least one capital letter and one digit"></td>
+    </tr>
+  </table>
+</fieldset>
+<br>
+<input type="checkbox" required> I declare that the information given above is true.
+<p align="center">
+  <button type="submit">Register</button>
+  <button type="reset">Clear form</button>
+</p>
+</form>
+</body>
+</html>

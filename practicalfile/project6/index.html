@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration Portal</title>
+</head>
+
+<body style="width:210mm; margin:auto;">
+
+<h1 align="center" style="color:#1f4e79;">Student Registration Form</h1>
+<p align="center">Online Admission Portal - Academic Year 2026-27</p>
+
+<form>
+<fieldset>
+  <legend style="color:#1f4e79;"><b>Personal Details</b></legend>
+  <table width="100%" cellpadding="6">
+    <tr>
+      <td width="18%">First Name</td>
+      <td width="32%"><input type="text" size="24" required></td>
+      <td width="18%">Last Name</td>
+      <td width="32%"><input type="text" size="24" required></td>
+    </tr>
+    <tr>
+      <td>Father's Name</td>
+      <td><input type="text" size="24" required></td>
+      <td>Mother's Name</td>
+      <td><input type="text" size="24" required></td>
+    </tr>
+    <tr>
+      <td>Date of Birth</td>
+      <td><input type="date" required></td>
+      <td>Gender</td>
+      <td>
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+      </td>
+    </tr>
+    <tr>
+      <td>Email</td>
+      <td><input type="email" size="24" required></td>
+      <td>Mobile Number</td>
+      <td><input type="tel" size="24" pattern="12345-67890" maxlength="10" required></td>
+    </tr>
+    <tr>
+      <td valign="top">Address</td>
+      <td colspan="3"><textarea rows="4" cols="62" required></textarea></td>
+    </tr>
+  </table>
+</fieldset>
+<br>
+<fieldset>
+  <legend style="color:#1f4e79;"><b>Academic Details</b></legend>
+  <table width="100%" cellpadding="6">
+    <tr>
+      <td width="18%">Course</td>
+      <td width="32%">
+        <select required>
+          <option value="">-- Select --</option>
+          <option>B.Tech</option><option>B.Sc</option><option>B.Com</option><option>BCA</option>
+        </select>
+      </td>
+      <td width="18%">Department</td>
+      <td width="32%">
+        <select required>
+          <option value="">Select</option>
+          <option>Computer Science</option><option>Commerce</option><option>Arts</option>
+        </select>
+      </td>
+    </tr>
+    <tr>
+      <td>Previous School</td>
+      <td><input type="text" size="24"></td>
+      <td>Percentage / CGPA</td>
+      <td><input type="text" size="24"></td>
+    </tr>
+    <tr>
+      <td>Interests</td>
+      <td colspan="3">
+        <input type="checkbox"> Sports
+        <input type="checkbox"> Music
+        <input type="checkbox"> Dance
+        <input type="checkbox"> Coding Club
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">Remarks</td>
+      <td colspan="3"><textarea rows="4" cols="62"></textarea></td>
+    </tr>
+  </table>
+</fieldset>
+<br>
+<fieldset>
+  <legend style="color:#1f4e79;"><b>Create Your Account</b></legend>
+  <table width="100%" cellpadding="6">
+    <tr>
+      <td width="18%">Username</td>
+      <td colspan="3"><input type="text" size="24" required></td>
+    </tr>
+    <tr>
+      <td>Password</td>
+      <td><input type="password" size="24" minlength="8" required></td>
+      <td>Confirm Password</td>
+      <td><input type="password" size="24" minlength="8" required></td>
+    </tr>
+  </table>
+</fieldset>
+<br>
+<input type="checkbox" required> I declare that the information given above is true.
+<p align="center">
+  <button type="submit">Register</button>
+  <button type="reset">Clear form</button>
+</p>
+</form>
+</body>
+</html>
