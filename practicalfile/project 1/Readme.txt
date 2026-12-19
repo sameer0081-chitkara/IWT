@@ -1,0 +1,2 @@
+AIM:
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
